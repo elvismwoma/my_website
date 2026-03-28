@@ -1,0 +1,110 @@
+:root {
+    --primary-color: #00bcd4;
+    --dark-color: #333;
+    --light-color: #f4f4f4;
+    --padding: 20px;
+}
+
+/* Box Model */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--light-color);
+}
+
+/* HEADER + FLEXBOX NAV */
+header {
+    background: var(--dark-color);
+    padding: 10px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+nav a:hover {
+    background: var(--primary-color);
+}
+
+/* HERO */
+.hero {
+    background: var(--primary-color);
+    color: white;
+    padding: 60px;
+    text-align: center;
+}
+
+/* MAIN */
+main {
+    padding: var(--padding);
+}
+
+/* GRID PROJECTS */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+article {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* TABLE */
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/* FORM */
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--dark-color);
+    color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+}
